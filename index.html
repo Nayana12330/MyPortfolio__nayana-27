@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nayana A — Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Nayana A, Computer Science graduate and Full Stack Developer specialising in Java, Web Development, and SQL.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+</head>
+<body>
+
+  <!-- ====== Top Nav Bar ====== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">Nayana A</div>
+    <nav>
+      <ul class="nav-links" id="nav-links">
+        <li class="nav-item active" data-section="home"><a href="#home">Home</a></li>
+        <li class="nav-item" data-section="skills"><a href="#skills">Skills</a></li>
+        <li class="nav-item" data-section="projects"><a href="#projects">Projects</a></li>
+        <li class="nav-item" data-section="experience"><a href="#experience">Experience</a></li>
+        <li class="nav-item" data-section="contact"><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav-btn" onclick="location.href='#contact'">Get In Touch</button>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ====== Floating Bottom Nav Pill ====== -->
+  <nav class="floating-nav" id="floating-nav" aria-label="Quick navigation">
+    <div class="fnav-home"><i class="fa-solid fa-house"></i></div>
+    <a href="#skills" class="fnav-link">Skills</a>
+    <div class="fnav-divider"></div>
+    <a href="#projects" class="fnav-link">Projects</a>
+    <div class="fnav-divider"></div>
+    <a href="#experience" class="fnav-link">Experience</a>
+    <div class="fnav-divider"></div>
+    <a href="#contact" class="fnav-link">Contact</a>
+  </nav>
+
+  <!-- ====== Hero Section ====== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fa-solid fa-code"></i> Full Stack Web Developer
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm<br>
+        <span class="name-highlight">Nayana A</span>
+        Designing<br>Web Solutions
+      </h1>
+      <p class="hero-desc">
+        Computer Science student at AMC Engineering College, Bengaluru.
+        I build full-stack apps with Java, craft responsive UIs,
+        and design optimised databases.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">Explore Projects</a>
+        <a href="#contact" class="btn-secondary">Let's Talk</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-ring hero-ring-1"></div>
+      <div class="hero-ring hero-ring-2"></div>
+      <div class="hero-ring hero-ring-3"></div>
+      <canvas id="canvas3d"></canvas>
+    </div>
+
+    <div class="hero-scroll-cue">
+      <i class="fa-solid fa-chevron-down"></i>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ====== About Strip ====== -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-text-block fade-up">
+        <div class="section-label"><i class="fa-solid fa-user"></i> About Me</div>
+        <h2 class="section-title">Building things that<br>live on the web.</h2>
+        <p>
+          I'm a B.Tech CSE graduate (Class of 2026) with a strong interest in full-stack
+          development. I love turning ideas into clean, functional web experiences —
+          from backend logic to polished frontends.
+        </p>
+        <p>
+          Currently interning as a Java Full Stack Developer at TAP Academy, where
+          I'm sharpening my skills with JDBC, Servlets, JSP, and MySQL while building
+          real-world applications.
+        </p>
+        <div style="margin-top: 16px;">
+          <a href="#contact" class="btn-form-submit" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;">
+            <i class="fa-regular fa-envelope"></i> Hire Me
+          </a>
+        </div>
+      </div>
+      <div class="about-stats fade-up">
+        <div class="stat-item">
+          <span class="stat-number">3+</span>
+          <span class="stat-label">Projects Shipped</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">6 mo</span>
+          <span class="stat-label">Industry Internship</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">2026</span>
+          <span class="stat-label">B.Tech Graduate</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Skills Section ====== -->
+  <section class="skills" id="skills">
+    <div class="skills-inner">
+      <div class="fade-up">
+        <div class="section-label"><i class="fa-solid fa-screwdriver-wrench"></i> Technical Skills</div>
+        <h2 class="section-title">What I work with.</h2>
+      </div>
+
+      <!-- Tech grid -->
+      <div class="skills-grid fade-up">
+        <div class="skill-card">
+          <div class="skill-logo"><i class="devicon-java-plain colored"></i></div>
+          <span class="skill-name">Java</span>
+          <span class="skill-category">Backend</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-logo"><i class="devicon-python-plain colored"></i></div>
+          <span class="skill-name">Python</span>
+          <span class="skill-category">Backend</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-logo"><i class="devicon-html5-plain colored"></i></div>
+          <span class="skill-name">HTML5</span>
+          <span class="skill-category">Frontend</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-logo"><i class="devicon-css3-plain colored"></i></div>
+          <span class="skill-name">CSS3</span>
+          <span class="skill-category">Frontend</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-logo"><i class="devicon-javascript-plain colored"></i></div>
+          <span class="skill-name">JavaScript</span>
+          <span class="skill-category">Frontend</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-logo"><i class="devicon-mysql-plain colored"></i></div>
+          <span class="skill-name">MySQL</span>
+          <span class="skill-category">Database</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-logo" style="color:#f73b20;font-size:1.8rem;"><i class="fa-solid fa-cubes"></i></div>
+          <span class="skill-name">OOP & DSA</span>
+          <span class="skill-category">Core CS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Projects Section ====== -->
+  <section class="projects" id="projects">
+    <div class="projects-inner">
+      <div class="fade-up">
+        <div class="section-label"><i class="fa-solid fa-rocket"></i> Portfolio</div>
+        <h2 class="section-title">Projects I've built.</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card fade-up">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80" alt="Fashion Store Web App">
+          </div>
+          <div class="project-body">
+            <div class="project-header">
+              <div class="project-icon-tile mint"><i class="fa-solid fa-bag-shopping"></i></div>
+              <a href="https://github.com/Nayana12330" target="_blank" class="project-link-btn">
+                <i class="fa-brands fa-github"></i> Code
+              </a>
+            </div>
+            <h3 class="project-title">Fashion Store Application</h3>
+            <p class="project-desc">
+              Full-stack online shopping app with secure auth, product catalog,
+              cart systems, and order management. Built with OOP principles and
+              MySQL integration.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Java</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">HTML5/CSS3</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card fade-up">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1531747118685-ca8fa6e08806?auto=format&fit=crop&w=600&q=80" alt="College Website & Chatbot">
+          </div>
+          <div class="project-body">
+            <div class="project-header">
+              <div class="project-icon-tile cobalt"><i class="fa-solid fa-robot"></i></div>
+              <a href="https://github.com/Nayana12330" target="_blank" class="project-link-btn">
+                <i class="fa-brands fa-github"></i> Code
+              </a>
+            </div>
+            <h3 class="project-title">College Website &amp; AI Chatbot</h3>
+            <p class="project-desc">
+              Responsive university admissions site integrated with an
+              AI chatbot that resolves student queries via REST-based communication.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">REST API</span>
+              <span class="project-tag">HTML5/CSS3</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card fade-up">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=600&q=80" alt="Eye Bank System">
+          </div>
+          <div class="project-body">
+            <div class="project-header">
+              <div class="project-icon-tile magenta"><i class="fa-solid fa-hospital"></i></div>
+              <a href="https://github.com/Nayana12330" target="_blank" class="project-link-btn">
+                <i class="fa-brands fa-github"></i> Code
+              </a>
+            </div>
+            <h3 class="project-title">Eye Bank Management System</h3>
+            <p class="project-desc">
+              Secure role-based donor and recipient registry portal with full CRUD
+              operations, automated data validation, and MySQL database integration.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">HTML5/CSS3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Experience Section ====== -->
+  <section class="experience" id="experience">
+    <div class="experience-inner">
+      <div class="fade-up">
+        <div class="section-label"><i class="fa-solid fa-route"></i> Journey</div>
+        <h2 class="section-title">Professional roadmap.</h2>
+      </div>
+
+      <div class="journey-timeline">
+        <!-- Internship -->
+        <div class="journey-item fade-up">
+          <div class="journey-dot"><i class="fa-solid fa-briefcase"></i></div>
+          <div class="journey-card">
+            <div class="journey-info">
+              <div>
+                <h3 class="journey-role">Java Full Stack Developer</h3>
+                <span class="journey-org">TAP Academy</span>
+              </div>
+              <div class="journey-time">
+                <i class="fa-regular fa-calendar-days"></i>
+                Apprentice / Intern &nbsp;·&nbsp; Jan 2026 – Present
+              </div>
+              <ul class="journey-desc-list">
+                <li>Learned Core Java and strengthened problem-solving by building varied programming challenges and applications.</li>
+                <li>Developed web applications using JDBC, Servlets, JSP, and MySQL for database connectivity and backend functionality.</li>
+                <li>Built responsive UIs with HTML, CSS, and JavaScript.</li>
+              </ul>
+              <div class="journey-skills">
+                <span class="journey-skill-tag">Java</span>
+                <span class="journey-skill-tag">MySQL</span>
+                <span class="journey-skill-tag">HTML</span>
+                <span class="journey-skill-tag">CSS</span>
+                <span class="journey-skill-tag">JavaScript</span>
+              </div>
+            </div>
+            <div class="journey-visual-card">
+              <img src="https://d2hqh62t23qj3u.cloudfront.net/assets/tapOffice.jpg" alt="TAP Academy">
+              <div class="journey-visual-overlay"></div>
+              <div class="journey-visual-text">
+                <div class="journey-visual-title">TAP Academy</div>
+                <div class="journey-visual-sub">Bangalore, India</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="journey-item fade-up">
+          <div class="journey-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="journey-card">
+            <div class="journey-info">
+              <div>
+                <h3 class="journey-role">B.Tech Computer Science &amp; Engineering</h3>
+                <span class="journey-org">AMC Engineering College</span>
+              </div>
+              <div class="journey-time">
+                <i class="fa-regular fa-calendar-days"></i>
+                Graduate &nbsp;·&nbsp; 2022 – 2026
+              </div>
+              <ul class="journey-desc-list">
+                <li>Specialised in Software Development with advanced coursework in Data Structures, Algorithms, and System Design.</li>
+                <li>Led cross-functional student teams in Web Development and Mobile App capstone projects.</li>
+                <li>Completed projects spanning full-stack development and database engineering.</li>
+              </ul>
+              <div class="journey-skills">
+                <span class="journey-skill-tag">Data Structures</span>
+                <span class="journey-skill-tag">Algorithms</span>
+                <span class="journey-skill-tag">OS</span>
+                <span class="journey-skill-tag">Software Eng.</span>
+              </div>
+            </div>
+            <div class="journey-visual-card">
+              <img src="https://tse2.mm.bing.net/th/id/OIP.xfIeIcDoRmyNgbsW9seuEgHaEI?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="AMC Engineering College">
+              <div class="journey-visual-overlay"></div>
+              <div class="journey-visual-text">
+                <div class="journey-visual-title">AMC Engineering College</div>
+                <div class="journey-visual-sub">Class of 2026 · Graduate</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Contact Section ====== -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-form-card fade-up">
+        <h3 class="contact-form-title">Send a message.</h3>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Your Name</label>
+            <input type="text" id="name" class="form-control" placeholder="What's your name?" required>
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label">Your Email</label>
+            <input type="email" id="email" class="form-control" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message" class="form-label">Your Message</label>
+            <textarea id="message" class="form-control" placeholder="How can I help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn-form-submit">Send Message</button>
+        </form>
+      </div>
+
+      <div class="contact-info-column fade-up">
+        <div>
+          <div class="section-label"><i class="fa-regular fa-paper-plane"></i> Contact</div>
+          <h3 class="contact-info-title">Let's work<br>together.</h3>
+          <p class="contact-info-desc">
+            I'm currently looking for internship and junior developer opportunities.
+            Have a question or want to discuss a project? Reach out anytime.
+          </p>
+        </div>
+
+        <div class="contact-details-list">
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon coral"><i class="fa-regular fa-envelope"></i></div>
+            <div class="contact-detail-content">
+              <span class="contact-detail-label">Email</span>
+              <a href="mailto:nayanaa340@gmail.com" class="contact-detail-value">nayanaa340@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon cobalt"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-detail-content">
+              <span class="contact-detail-label">Phone</span>
+              <a href="tel:+917483616371" class="contact-detail-value">+91 7483616371</a>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon mint"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-detail-content">
+              <span class="contact-detail-label">Location</span>
+              <span class="contact-detail-value">Bengaluru, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Footer ====== -->
+  <footer>
+    <div class="footer-logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">Nayana A</div>
+    <div class="footer-socials">
+      <a href="https://github.com/Nayana12330" target="_blank" class="footer-social-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://linkedin.com/in/nayana-a-" target="_blank" class="footer-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="mailto:nayanaa340@gmail.com" class="footer-social-link" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+    </div>
+    <p class="footer-copy">&copy; 2026 Nayana A. All rights reserved.</p>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="alert" aria-live="polite">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toast-msg">Message sent!</span>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
